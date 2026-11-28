@@ -51,7 +51,7 @@ npx skills remove wakariyasui-nihongo
 
 ### 改善結果（読み手が「ジュニア」の場合）
 
-使用モデル：Claude Sonnet5.5
+使用モデル：Claude Sonnet 5.5
 
 ```
 文章がまとまりをもって読めるかどうかは、
